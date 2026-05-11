@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 222.744 67.197">
+  <defs>
+    <style>
+      .cls-1 {
+        font-family: Aileron-SemiBold, Aileron;
+        font-size: 24.148px;
+        font-weight: 600;
+      }
+
+      .cls-1, .cls-2 {
+        fill: #503367;
+      }
+
+      .cls-3 {
+        fill: #dcdbdd;
+      }
+
+      .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-2, .cls-8, .cls-9 {
+        stroke-width: 0px;
+      }
+
+      .cls-4 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-4, .cls-5, .cls-9 {
+        mix-blend-mode: multiply;
+      }
+
+      .cls-4, .cls-9 {
+        opacity: .3;
+      }
+
+      .cls-10 {
+        isolation: isolate;
+      }
+
+      .cls-5 {
+        fill: url(#linear-gradient-4);
+        opacity: .5;
+      }
+
+      .cls-6 {
+        fill: #933d7d;
+      }
+
+      .cls-7 {
+        fill: url(#linear-gradient-3);
+        mix-blend-mode: screen;
+        opacity: .4;
+      }
+
+      .cls-11 {
+        font-family: Aileron-Light, Aileron;
+        font-size: 13.518px;
+        font-weight: 300;
+      }
+
+      .cls-11, .cls-8 {
+        fill: #f52a72;
+      }
+
+      .cls-9 {
+        fill: url(#linear-gradient);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="18.971" y1="36.344" x2="28.103" y2="26.682" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0f7aef"/>
+      <stop offset="1" stop-color="#6ce3ff"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="52.216" y1="27.316" x2="41.565" y2="28.062" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a51af4"/>
+      <stop offset=".758" stop-color="#6900bc"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="37.325" y1="57.824" x2="38.224" y2="45.535" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e36eff"/>
+      <stop offset="1" stop-color="#e36eff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-4" x1="13.462" y1="43.324" x2="56.976" y2="43.324" xlink:href="#linear-gradient-2"/>
+  </defs>
+  <g class="cls-10">
+    <g id="Layer_1" data-name="Layer 1">
+      <g>
+        <g>
+          <path class="cls-6" d="M19.196,21.81c5.252-6.952,15.632-8.691,24.414-6.305-18.523.311-28.045,21.23-17.725,27.819,0,0-9.581-.955-10.539-8.643-.958-7.687,3.85-12.871,3.85-12.871Z"/>
+          <path class="cls-9" d="M19.196,21.81s-4.808,5.184-3.85,12.871c.958,7.687,10.539,8.643,10.539,8.643-3.01-1.922-4.33-5.064-4.232-8.557-3.093-2.2-5.003-9.431-2.457-12.957Z"/>
+          <path class="cls-2" d="M51.948,22.571c-7.724-6.831-21.437,4.634-24.172,10.545,6.781-10.557,22.844-5.372,23.379,1.565,3.709-4.891.793-12.11.793-12.11Z"/>
+          <path class="cls-4" d="M51.948,22.571c-3.008-2.66-6.924-2.539-10.746-1.058,6.58-1.724,9.394,4.623,7.125,8.594,1.63,1.284,2.697,2.876,2.828,4.575,3.709-4.891.793-12.11.793-12.11Z"/>
+          <path class="cls-2" d="M19.723,50.966c3.946,4.005,9.43,6.49,15.497,6.49,12.016,0,21.757-9.741,21.757-21.757,0-.952-.068-1.887-.186-2.807-15.905,14.382-32.244,17.458-37.067,18.074Z"/>
+          <path class="cls-7" d="M20.845,50.617c3.708,3.764,8.862,6.099,14.563,6.099,11.292,0,20.446-9.154,20.446-20.446,0-.895-.064-1.773-.175-2.638-14.947,13.515-30.301,16.406-34.833,16.984Z"/>
+          <path class="cls-5" d="M56.976,35.699c0-.952-.068-1.887-.186-2.807-15.905,14.382-32.244,17.458-37.067,18.074,1.023,1.038,2.15,1.974,3.363,2.791,6.84-.462,23.848-7.557,33.76-15.687.084-.779.131-1.569.131-2.371Z"/>
+          <path class="cls-3" d="M67.562,27.936l-10.132.312,1.095,2.681.168.392c-5.039,3.645-10.885,7.398-15.618,9.797-14.202,7.199-27.561,10.22-29.838,6.748-.781-1.19-.117-2.949,1.726-5.037-2.81,2.585-3.412,4.881-2.268,6.701,3.534,5.62,17.076,3.418,30.82-3.549,5.488-2.782,11.89-6.589,16.833-10.792l1.34,3.133,5.875-10.387Z"/>
+          <path class="cls-8" d="M48.3,20.69c1.553.306,3.53,1.514,3.244,3.391-.064.419-.084.844-.238,1.239-4.349,11.114-20.9,19.936-29.787,14.525-4.582-2.79-7.194-11.908-2.323-18.034-7.145,8.109-6.477,18.838-2.601,23.364,4.792,5.596,22.857-.988,39.885-12.458,0-3.318-2.533-10.924-8.18-12.026Z"/>
+        </g>
+        <g>
+          <text class="cls-1" transform="translate(69.563 36.49)"><tspan x="0" y="0">Impact Edge</tspan></text>
+          <text class="cls-11" transform="translate(70.696 52.852)"><tspan x="0" y="0">MARKETING AGENCY</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
