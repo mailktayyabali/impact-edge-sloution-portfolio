@@ -1,16 +1,6 @@
 import { CheckCircle } from 'lucide-react';
-import { useState } from 'react';
 
 export default function Contact() {
-  const [isSubmitting, setIsSubmitting] = useState(false);
-
-  const handleSubmit = (e) => {
-    // Optional handling, though Netlify parses it, standard React would handle this.
-    // But to let Netlify handle it statically via DOM parsing, we render proper hidden input.
-    setIsSubmitting(true);
-    // Form submits naturally unless we use preventDefault, which we shouldn't if redirecting to /thank-you.html.
-  };
-
   return (
     <section id="contact" className="py-24 bg-gradient-to-br from-accent-indigo via-indigo-600 to-accent-blue relative overflow-hidden">
       {/* Abstract background element */}
@@ -35,33 +25,51 @@ export default function Contact() {
           </div>
 
           <form 
-            name="contact" 
+            action="https://formspree.io/f/xnjwwrga"
             method="POST" 
-            data-netlify="true" 
-            netlify-honeypot="bot-field" 
-            action="/thank-you.html"
-            className="flex flex-col md:flex-row gap-4 max-w-xl mx-auto"
-            onSubmit={handleSubmit}
+            className="flex flex-col gap-5 max-w-xl mx-auto text-left"
           >
-            <input type="hidden" name="form-name" value="contact" />
-            {/* Honeypot */}
-            <p className="hidden">
-              <label>Don’t fill this out if you’re human: <input name="bot-field" /></label>
-            </p>
+            <div>
+              <label htmlFor="name" className="block text-sm font-semibold text-text-primary mb-1.5">Full Name</label>
+              <input 
+                type="text" 
+                id="name"
+                name="name" 
+                placeholder="Enter your full name" 
+                required 
+                className="w-full px-6 py-3.5 rounded-xl border border-gray-300 focus:ring-2 focus:ring-accent-indigo focus:border-accent-indigo outline-none transition-all text-text-primary bg-gray-50 font-medium placeholder:text-gray-400"
+              />
+            </div>
 
-            <input 
-              type="email" 
-              name="email" 
-              placeholder="Enter your email to get started" 
-              required 
-              className="flex-grow px-6 py-4 rounded-xl border border-gray-300 focus:ring-2 focus:ring-accent-indigo focus:border-accent-indigo outline-none transition-all text-text-primary bg-gray-50 font-medium"
-            />
+            <div>
+              <label htmlFor="email" className="block text-sm font-semibold text-text-primary mb-1.5">Email Address</label>
+              <input 
+                type="email" 
+                id="email"
+                name="email" 
+                placeholder="Enter your email address" 
+                required 
+                className="w-full px-6 py-3.5 rounded-xl border border-gray-300 focus:ring-2 focus:ring-accent-indigo focus:border-accent-indigo outline-none transition-all text-text-primary bg-gray-50 font-medium placeholder:text-gray-400"
+              />
+            </div>
+
+            <div>
+              <label htmlFor="message" className="block text-sm font-semibold text-text-primary mb-1.5">Message</label>
+              <textarea 
+                id="message"
+                name="message" 
+                rows="4"
+                placeholder="Describe your project or inquiry" 
+                required 
+                className="w-full px-6 py-3.5 rounded-xl border border-gray-300 focus:ring-2 focus:ring-accent-indigo focus:border-accent-indigo outline-none transition-all text-text-primary bg-gray-50 font-medium resize-none placeholder:text-gray-400"
+              ></textarea>
+            </div>
+
             <button 
               type="submit" 
-              disabled={isSubmitting}
-              className="bg-accent-indigo hover:bg-accent-blue text-white font-bold px-8 py-4 rounded-xl transition-all transform hover:-translate-y-0.5 shadow-lg shadow-accent-indigo/30 whitespace-nowrap disabled:opacity-70 disabled:cursor-not-allowed"
+              className="w-full mt-2 bg-accent-indigo hover:bg-accent-blue text-white font-bold px-8 py-4 rounded-xl transition-all transform hover:-translate-y-0.5 shadow-lg shadow-accent-indigo/30 whitespace-nowrap"
             >
-              {isSubmitting ? 'Sending...' : 'Start Your Growth Journey'}
+              Start Your Growth Journey
             </button>
           </form>
           
